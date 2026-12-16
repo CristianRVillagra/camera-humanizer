@@ -1,5 +1,7 @@
 # Camera Humanizer
 
+<img src="docs/images/cover.png" alt="Camera Humanizer" width="320" align="right">
+
 **Natural hand-held camera motion for Blender, optionally synced to the kick drum of a MIDI file.**
 
 Camera Humanizer makes a Blender camera feel like it is held by a real person instead of a tripod or a robot. It layers several kinds of organic motion: a small hand tremor, a slow drift of the framing, and the operator's breathing. Their energy rises and falls over time, so the result never feels like a repeating loop.
@@ -252,6 +254,8 @@ To report a problem, please [open an issue](https://github.com/CristianRVillagra
 Created by **Cristián R. Villagra** · [cristianvillagra.com](https://cristianvillagra.com)
 
 Camera Humanizer was made for the drum-loop videos of the **Free Music Resources** channel, and is now shared for everyone to use.
+
+Camera Humanizer is free. If it helps your work, you can leave a tip on [Gumroad](https://cristianrvillagra.gumroad.com/l/camera-humanizer) or [Ko-fi](https://ko-fi.com/s/70c0684769).
 
 ## License
 
