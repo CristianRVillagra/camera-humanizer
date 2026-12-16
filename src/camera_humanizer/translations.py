@@ -44,10 +44,10 @@ MESSAGES: dict[str, tuple[str, str, str]] = {
         "핸드헬드 모션을 적용할 카메라",
         "A câmera que recebe o movimento de câmera na mão",
     ),
-    "Use Scene Frame Range": (
-        "シーンのフレーム範囲を使用",
-        "씬 프레임 범위 사용",
-        "Usar Faixa de Quadros da Cena",
+    "Use Scene Range": (
+        "シーンの範囲を使用",
+        "씬 범위 사용",
+        "Usar Faixa da Cena",
     ),
     "Animate the scene's whole frame range. Turn off to choose the frames yourself": (
         "シーンのフレーム範囲全体をアニメーションします。オフにするとフレームを自分で指定できます",

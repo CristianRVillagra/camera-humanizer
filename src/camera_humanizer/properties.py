@@ -42,7 +42,7 @@ class CameraHumanizerSettings(PropertyGroup):
         poll=_camera_only,
     )
     use_scene_range: BoolProperty(
-        name="Use Scene Frame Range",
+        name="Use Scene Range",
         description="Animate the scene's whole frame range. Turn off to choose the frames yourself",
         default=True,
     )

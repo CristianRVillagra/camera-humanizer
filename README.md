@@ -80,7 +80,7 @@ The panel lives in **3D Viewport › Sidebar (N) › Humanizer**. The top sectio
 | Setting | What it does |
 | --- | --- |
 | **Camera** | The camera that gets the hand-held motion. |
-| **Use Scene Frame Range** | When on, the scene's frame range is animated. Turn it off to set **Start** and **End** yourself. |
+| **Use Scene Range** | When on, the scene's frame range is animated. Turn it off to set **Start** and **End** yourself. |
 | **Strength** | Scales every movement at once: 1 uses the amounts below as they are, 2 doubles them and 0.5 halves them. Depth-of-field pulses are not affected. |
 | **Generate Hand-Held Motion** | Creates the motion. Generating again replaces the previous take in the same frame range and keeps keys outside it. |
 | **Remove Hand-Held Motion** | Removes the motion and the helper object. The camera's position, parent and depth of field go back exactly to how they were. |
