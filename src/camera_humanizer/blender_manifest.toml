@@ -1,0 +1,27 @@
+schema_version = "1.0.0"
+
+id = "camera_humanizer"
+version = "1.0.0"
+name = "Camera Humanizer"
+tagline = "Natural hand-held camera motion, optionally synced to MIDI"
+maintainer = "Cristián R. Villagra"
+type = "add-on"
+
+website = "https://github.com/CristianRVillagra/camera-humanizer"
+
+tags = ["Animation", "Camera"]
+
+blender_version_min = "4.2.0"
+
+license = ["SPDX:GPL-3.0-or-later"]
+copyright = ["2026 Cristián R. Villagra"]
+
+[permissions]
+files = "Read MIDI files and save presets"
+
+[build]
+paths_exclude_pattern = [
+  "__pycache__/",
+  "*.pyc",
+  ".*",
+]

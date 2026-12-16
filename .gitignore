@@ -1,0 +1,39 @@
+# Python
+__pycache__/
+*.py[cod]
+*$py.class
+*.so
+.Python
+*.egg-info/
+.pytest_cache/
+.mypy_cache/
+.ruff_cache/
+
+# Blender
+*.blend1
+*.blend2
+*.blend@
+*.orig
+
+# macOS
+.DS_Store
+.AppleDouble
+.LSOverride
+Icon?
+._*
+
+# VSCode
+.vscode/
+**/.vscode/
+
+# JetBrains
+.idea/
+
+# Logs
+*.log
+
+# Build artifacts
+dist/
+
+# Blender test downloads
+blender-*/

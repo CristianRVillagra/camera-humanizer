@@ -1,0 +1,13 @@
+# Tooling only: the add-on is installed in Blender as an extension
+# (see scripts/build.sh), not with pip.
+[project]
+name = "camera-humanizer"
+version = "1.0.0"
+description = "Natural hand-held camera motion for Blender, optionally synced to MIDI"
+authors = [{ name = "Cristián R. Villagra" }]
+requires-python = ">=3.11"
+license = "GPL-3.0-or-later"
+readme = "README.md"
+
+[tool.pytest.ini_options]
+testpaths = ["tests"]
