@@ -8,8 +8,8 @@ jobs:
   python:
     runs-on: ubuntu-latest
     steps:
-      - uses: actions/checkout@v4
-      - uses: actions/setup-python@v5
+      - uses: actions/checkout@v7
+      - uses: actions/setup-python@v7
         with:
           python-version: "3.11"
       - run: python -m pip install pytest
@@ -22,7 +22,7 @@ jobs:
       matrix:
         series: ["4.2", "4.5", "5.2", "5.3"]
     steps:
-      - uses: actions/checkout@v4
+      - uses: actions/checkout@v7
       - name: Install system libraries
         run: |
           sudo apt-get update
@@ -30,9 +30,10 @@ jobs:
       - name: Download Blender ${{ matrix.series }}
         run: |
           base="https://download.blender.org/release/Blender${{ matrix.series }}/"
-          file=$(curl -s "$base" | grep -oE "blender-${{ matrix.series }}\.[0-9]+-linux-x64\.tar\.xz" | sort -V | tail -1)
+          file=$(curl -sS --retry 5 --retry-all-errors --retry-delay 10 "$base" | grep -oE "blender-${{ matrix.series }}\.[0-9]+-linux-x64\.tar\.xz" | sort -V | tail -1)
           echo "Using $file"
-          curl -sSfL "$base$file" | tar -xJ
+          curl -sSfL --retry 5 --retry-all-errors --retry-delay 10 -o blender.tar.xz "$base$file"
+          tar -xJf blender.tar.xz && rm blender.tar.xz
           echo "BLENDER=$PWD/${file%.tar.xz}/blender" >> "$GITHUB_ENV"
       - name: Validate and build the extension
         run: ./scripts/build.sh
