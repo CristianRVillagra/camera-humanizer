@@ -345,7 +345,6 @@ MESSAGES: dict[str, tuple[str, str, str]] = {
         "Free Music Resources 채널을 위해 만들었습니다",
         "Feito para o canal Free Music Resources",
     ),
-    "Website": ("ウェブサイト", "웹사이트", "Site"),
     "Documentation": ("ドキュメント", "문서", "Documentação"),
     "Report a Problem": ("問題を報告", "문제 신고", "Relatar um Problema"),
 

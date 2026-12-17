@@ -4,6 +4,12 @@ All notable changes to Camera Humanizer are listed here. The format follows
 [Keep a Changelog](https://keepachangelog.com/en/1.1.0/) and the project uses
 [Semantic Versioning](https://semver.org/).
 
+## [1.0.1] - 2026-12-17
+
+### Changed
+- The About section no longer has a Website button. It keeps the links to the
+  documentation and the issue tracker, as the Blender Extensions guidelines ask.
+
 ## [1.0.0] - 2026-12-15
 
 First public release.

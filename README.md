@@ -146,7 +146,7 @@ Lets each direction calm down and wake up on its own, so the shake is never the 
 
 ### About
 
-Shows the version and credits, with links to the website, this documentation and the issue tracker.
+Shows the version and credits, with links to this documentation and the issue tracker.
 
 ## Music sync (MIDI)
 

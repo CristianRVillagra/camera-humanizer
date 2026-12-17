@@ -199,7 +199,6 @@ class CAMERA_HUMANIZER_PT_about(_Base, Panel):
         col.label(text=iface_("Created by {}").format(about.AUTHOR))
         col.label(text="Made for the Free Music Resources channel")
         col = layout.column(align=True)
-        col.operator("wm.url_open", text="Website", icon="URL").url = about.WEBSITE_URL
         col.operator("wm.url_open", text="Documentation", icon="HELP").url = about.DOCS_URL
         col.operator("wm.url_open", text="Report a Problem", icon="ERROR").url = about.ISSUES_URL
 

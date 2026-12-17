@@ -2,7 +2,7 @@
 # (see scripts/build.sh), not with pip.
 [project]
 name = "camera-humanizer"
-version = "1.0.0"
+version = "1.0.1"
 description = "Natural hand-held camera motion for Blender, optionally synced to MIDI"
 authors = [{ name = "Cristián R. Villagra" }]
 requires-python = ">=3.11"

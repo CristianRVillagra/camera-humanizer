@@ -1,7 +1,7 @@
 schema_version = "1.0.0"
 
 id = "camera_humanizer"
-version = "1.0.0"
+version = "1.0.1"
 name = "Camera Humanizer"
 tagline = "Natural hand-held camera motion, optionally synced to MIDI"
 maintainer = "Cristián R. Villagra"
