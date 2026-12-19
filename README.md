@@ -43,9 +43,17 @@ It works on top of whatever your camera already does. Your camera's keyframes, p
 
 ## Installation
 
+### From Blender Extensions (recommended)
+
+Camera Humanizer is on the official [Blender Extensions](https://extensions.blender.org/add-ons/camera-humanizer/) platform, so you can install it from inside Blender:
+
+1. Open **Edit › Preferences › Get Extensions**.
+2. If asked, click **Allow Online Access**.
+3. Search for **Camera Humanizer** and click **Install**.
+
 ### From a file
 
-1. Download `camera_humanizer-<version>.zip`. Do not unzip it.
+1. Download `camera_humanizer-<version>.zip` from [Releases](https://github.com/CristianRVillagra/camera-humanizer/releases/latest). Do not unzip it.
 2. In Blender, open **Edit › Preferences › Get Extensions**.
 3. Click the **⌄** menu in the top-right corner and choose **Install from Disk…**.
 4. Select the zip file.
@@ -54,7 +62,7 @@ You can also drag the zip file onto the Blender window.
 
 ### Updating
 
-Install the new zip the same way. Your presets are kept.
+If you installed it from Blender Extensions, Blender lets you know when there is an update in **Get Extensions**. If you installed it from a file, install the new zip the same way. Either way, your presets are kept.
 
 ### Uninstalling
 
